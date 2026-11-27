@@ -23,7 +23,7 @@
 [![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=Trello&logoColor=fff)](https://trello.com/)
 [![XML](https://img.shields.io/badge/XML-FF7518?style=for-the-badge&logo=XML&logoColor=fff)](https://developer.mozilla.org/en-US/docs/Web/XML/Guides/XML_introduction)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=fff)](https://developer.android.com/compose)
-
+[![EJS](https://img.shields.io/badge/EJS-3DDC84?style=for-the-badge&logo=ejs&logoColor=white)](https://developer.android.com/)
 
 
 *A comprehensive collection of mobile applications and collaborative systems showcasing modern development practices*
